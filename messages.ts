@@ -1,0 +1,46 @@
+// The picker's texts: the providers plugin's own are not public, and the two section headings are new.
+
+import { latestModelsPlugin } from "./plugin.ts";
+
+export const messages = latestModelsPlugin.messages({
+	en: {
+		latest: "Latest",
+		legacy: "Legacy",
+		model: "Model",
+		modelSkeleton: "Model name",
+		chooseModel: "Choose a model",
+		noModel: "No model chosen",
+		noModelRow: "No model",
+		search: "Search models",
+		noneFound: "No models found.",
+		notAvailable: "Not available here",
+		noProviders: "No models here: a model provider in this workspace or above gives them",
+		noModelsHere: "No models here: a model provider in this place or above gives them.",
+		addProvider: "Add a model provider",
+		modelsTitle: "Models",
+		thinking: "Thinking",
+		thinkingLevel: "Thinking level",
+		pickedModel: (name: string, provider: string) => `Model: ${name} (${provider})`,
+		pickedLevel: (level: string) => `Thinking level: ${level}`,
+	},
+	de: {
+		latest: "Aktuell",
+		legacy: "Ältere",
+		model: "Modell",
+		modelSkeleton: "Modellname",
+		chooseModel: "Modell wählen",
+		noModel: "Kein Modell gewählt",
+		noModelRow: "Kein Modell",
+		search: "Modelle suchen",
+		noneFound: "Keine Modelle gefunden.",
+		notAvailable: "Hier nicht verfügbar",
+		noProviders: "Hier keine Modelle: ein Modellanbieter in diesem Workspace oder darüber liefert sie",
+		noModelsHere: "Hier keine Modelle: ein Modellanbieter an diesem Ort oder darüber liefert sie.",
+		addProvider: "Modellanbieter hinzufügen",
+		modelsTitle: "Modelle",
+		thinking: "Denken",
+		thinkingLevel: "Denkstufe",
+		pickedModel: (name: string, provider: string) => `Modell: ${name} (${provider})`,
+		pickedLevel: (level: string) => `Denkstufe: ${level}`,
+	},
+});
